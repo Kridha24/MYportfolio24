@@ -19,7 +19,7 @@ export function EducationSection() {
     >
       <Container>
         <SectionHeading
-          eyebrow="EDUCATION & LEADERSHIP // 07"
+          eyebrow="EDUCATION & LEADERSHIP // 08"
           title="Education & Beyond Engineering"
           description="A balanced foundation: rigorous academic computer science coursework paired with high-pressure athletic leadership and team discipline."
         />

@@ -1,8 +1,5 @@
 import React from "react";
 import {
-  Database,
-  SlidersHorizontal,
-  Cpu,
   CheckCircle2,
   Network,
   Search,
@@ -13,7 +10,6 @@ import {
   Filter,
   Target,
   ArrowRight,
-  Layers,
 } from "lucide-react";
 
 interface PipelineStep {
@@ -39,36 +35,6 @@ export function ResumeProjectVisual({ projectId }: ResumeProjectVisualProps) {
       footerNote: string;
     }
   > = {
-    "airbnb-price-prediction": {
-      header: "REGRESSION_WORKFLOW // INFERENCE_PARITY",
-      status: "Reference Study Pipeline",
-      accentText: "text-amber-600 dark:text-amber-400",
-      accentBorder: "border-amber-500/25",
-      accentBg: "bg-amber-500/10",
-      steps: [
-        {
-          label: "01. Exploratory Data Analysis",
-          detail: "Examined distributions, missing values & outlier skew across listing attributes.",
-          icon: <Database className="w-4 h-4 text-amber-500" />,
-        },
-        {
-          label: "02. Feature Preprocessing",
-          detail: "Categorical encoding & numerical scaling aligned between train and inference.",
-          icon: <SlidersHorizontal className="w-4 h-4 text-cyan-500" />,
-        },
-        {
-          label: "03. Model Comparison",
-          detail: "Reviewed scikit-learn, XGBoost & CatBoost regression baselines.",
-          icon: <Cpu className="w-4 h-4 text-violet-500" />,
-        },
-        {
-          label: "04. Packaging Concepts",
-          detail: "Studied Flask endpoints, Docker containerization & DVC tracking concepts.",
-          icon: <Layers className="w-4 h-4 text-emerald-500" />,
-        },
-      ],
-      footerNote: "Focus: Avoiding training-serving skew during regression inference.",
-    },
     "researchgraph-ai-project": {
       header: "GRAPH_RAG // CITATION_GROUNDED_QA",
       status: "9th / 20 Teams · 52/52 Tests",

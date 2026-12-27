@@ -16,8 +16,8 @@ const CREDENTIAL_SIGNALS: CredentialSignal[] = [
   },
   {
     icon: <Briefcase className="w-4 h-4 text-cyan-600 dark:text-[#67e8f9]" />,
-    label: "2 Internships",
-    subtext: "Agastyaan & 3Skills",
+    label: "Summer Training",
+    subtext: "Agastyaan Technology",
   },
   {
     icon: <Cpu className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />,

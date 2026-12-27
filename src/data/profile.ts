@@ -12,7 +12,7 @@ export const PROFILE_DATA: Profile = {
   heroGreeting: "Hi, I’m",
   headline: "Aspiring Software Engineer & AI/ML Enthusiast",
   supportingText:
-    "Driven final-year B.Tech Computer Science student with 2 internships and hands-on experience in full-stack software engineering and AI/ML applications. Available from January 2027.",
+    "Driven final-year B.Tech Computer Science student with summer training, open-source contributions, and hands-on experience in full-stack software engineering and AI/ML applications. Available from January 2027.",
   heroDescription:
     "I build reliable full-stack applications, backend systems, and AI-powered solutions that address practical problems through thoughtful architecture, secure implementation, and maintainable code.",
   credibilityStrip: [
@@ -22,8 +22,8 @@ export const PROFILE_DATA: Profile = {
       iconName: "GraduationCap",
     },
     {
-      label: "2 Internships",
-      detail: "Agastyaan & 3Skills",
+      label: "Summer Training",
+      detail: "Agastyaan Technology",
       iconName: "Briefcase",
     },
     {
@@ -48,7 +48,7 @@ export const PROFILE_DATA: Profile = {
   aboutNarrative: [
     "I’m Mihir Shekhar Gupta, a Computer Science and Engineering undergraduate and an aspiring Software Engineer with a growing focus on Artificial Intelligence and Machine Learning.",
     "My interest in technology goes beyond learning individual programming languages or frameworks. I enjoy understanding how complete systems work—from the user interface and API layer to databases, authentication, real-time communication, AI services, testing, and deployment.",
-    "Through my internships in full-stack development and AI/ML, I have gained practical experience working with Python, JavaScript, TypeScript, React, Node.js, FastAPI, databases, data preprocessing, and machine-learning workflows. These experiences helped me understand how engineering decisions affect usability, maintainability, security, and overall product quality.",
+    "Through my summer training in full-stack development at Agastyaan Technology and independent AI/ML & open-source engineering work, I have gained practical experience working with Python, JavaScript, TypeScript, React, Node.js, FastAPI, databases, data preprocessing, and machine-learning workflows. These experiences helped me understand how engineering decisions affect usability, maintainability, security, and overall product quality.",
     "I have applied these skills to projects across different problem domains. HomeMind AI explores multi-tenant household management and AI-assisted workflows. AI Finance Controller focuses on verification-first financial reconciliation, exception handling, secure webhooks, and human oversight. TRAFFIQ applies computer vision to traffic-density analysis, while BuildEase explores role-based collaboration and real-time communication in construction workflows.",
     "I approach projects as complete engineering problems rather than isolated coding exercises. I start by understanding the problem, identifying the intended users, breaking the system into clear components, choosing suitable technologies, and considering edge cases, security, testing, and future scalability.",
     "Alongside full-stack and AI/ML development, I’m developing a stronger understanding of how applications are packaged, deployed, monitored, and maintained. I have worked with Docker and Docker Compose for multi-service environments and am currently learning Kubernetes, AWS, CI/CD, cloud networking, and production observability.",
@@ -65,7 +65,7 @@ export const PROFILE_DATA: Profile = {
     },
     {
       label: "Practical Experience",
-      detail: "Full-Stack and AI/ML internships",
+      detail: "Summer Training at Agastyaan Technology",
       iconName: "Briefcase",
     },
     {

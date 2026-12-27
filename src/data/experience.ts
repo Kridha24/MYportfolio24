@@ -2,23 +2,10 @@ import { ExperienceItem } from "@/types/portfolio";
 
 export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
-    id: "3skills-aiml",
-    role: "AI/ML Virtual Intern",
-    company: "3Skills",
-    type: "Virtual Internship",
-    period: "Jan – Mar 2026",
-    location: "Remote",
-    responsibilities: [
-      "Built Python/scikit-learn machine-learning workflows from raw data to evaluation; performed exploratory analysis, cleaned missing/inconsistent values and engineered numerical/categorical features with Pandas and NumPy.",
-      "Trained and validated models, inspected prediction errors, and iterated on preprocessing and evaluation to understand failure cases and document reproducible findings.",
-    ],
-    technologies: ["Python", "scikit-learn", "Pandas", "NumPy"],
-  },
-  {
     id: "agastyaan-fullstack",
-    role: "Full-Stack Developer Intern",
+    role: "Full-Stack Development — Summer Training",
     company: "Agastyaan Technology",
-    type: "Internship",
+    type: "Summer Training",
     period: "Jun – Jul 2025",
     location: "On-site / Hybrid",
     responsibilities: [

@@ -29,7 +29,7 @@ export function CertificationsAchievementsSection() {
     >
       <Container>
         <SectionHeading
-          eyebrow="CERTIFICATIONS & ACHIEVEMENTS // 06"
+          eyebrow="CERTIFICATIONS & ACHIEVEMENTS // 07"
           title="Certifications, Hackathons & Leadership"
           description="Verified technical certifications, competitive machine-learning and hackathon builds, and leadership milestones from my resume."
         />

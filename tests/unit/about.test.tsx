@@ -25,7 +25,7 @@ describe("AboutSection Component", () => {
     expect(screen.getByText("I.K. Gujral Punjab Technical University")).toBeInTheDocument();
 
     expect(screen.getByText("Practical Experience")).toBeInTheDocument();
-    expect(screen.getByText("Full-Stack and AI/ML internships")).toBeInTheDocument();
+    expect(screen.getByText("Summer Training at Agastyaan Technology")).toBeInTheDocument();
 
     expect(screen.getByText("Engineering Focus")).toBeInTheDocument();
     expect(screen.getByText("Backend, full-stack, AI and computer vision")).toBeInTheDocument();

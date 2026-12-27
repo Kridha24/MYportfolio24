@@ -109,7 +109,7 @@ describe("HeroSection Component", () => {
     render(<HeroSection />);
 
     expect(screen.getByText("B.Tech CSE")).toBeInTheDocument();
-    expect(screen.getByText("2 Internships")).toBeInTheDocument();
+    expect(screen.getByText("Summer Training")).toBeInTheDocument();
     expect(screen.getByText("AI + Full-Stack Projects")).toBeInTheDocument();
     expect(screen.getByText("University Cricket Vice-Captain")).toBeInTheDocument();
   });

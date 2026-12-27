@@ -70,7 +70,7 @@ export function SkillsSection() {
     >
       <Container>
         <SectionHeading
-          eyebrow="SKILLS // 04"
+          eyebrow="SKILLS // 05"
           title="Technical Competencies Matrix"
           description="Structured by core engineering disciplines. Clear, scan-friendly toolsets without arbitrary percentage bars or decorative fluff."
         />

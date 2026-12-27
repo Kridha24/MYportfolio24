@@ -10,13 +10,13 @@ export function ExperienceSection() {
     <section
       id="experience"
       className="py-20 border-t border-slate-200/80 dark:border-white/8 relative"
-      aria-label="Work Experience and Internships"
+      aria-label="Practical Experience and Summer Training"
     >
       <Container>
         <SectionHeading
           eyebrow="EXPERIENCE // 02"
           title="Practical Engineering Experience"
-          description="Verified hands-on industry internships spanning full-stack web architectures and machine learning engineering workflows."
+          description="Hands-on summer training spanning full-stack application development, relational database design, and REST API integration."
         />
 
         {/* Timeline wrapper */}

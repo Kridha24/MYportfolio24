@@ -66,30 +66,6 @@ export interface ResumeProjectHighlight {
 
 export const RESUME_ADDITIONAL_PROJECTS: ResumeProjectHighlight[] = [
   {
-    id: "airbnb-price-prediction",
-    title: "Airbnb Price Prediction",
-    subtitle: "Personal ML Project",
-    category: "AI / ML",
-    summary:
-      "End-to-end regression workflow study for predicting rental prices from listing attributes with strict inference consistency.",
-    highlights: [
-      "Examined data distributions, missing values, categorical encoding, and feature preprocessing.",
-      "Reviewed training and comparison of regression models using scikit-learn, XGBoost, and CatBoost, focusing on validating predictions and avoiding inconsistent preprocessing at inference.",
-      "Examined Flask prediction endpoints, Docker containerization, and DVC pipeline concepts in a reference implementation (study activities, not independently verified deployment results).",
-    ],
-    technologies: [
-      "Python",
-      "Pandas",
-      "NumPy",
-      "scikit-learn",
-      "XGBoost",
-      "CatBoost",
-      "Flask",
-      "Docker",
-      "DVC",
-    ],
-  },
-  {
     id: "researchgraph-ai-project",
     title: "ResearchGraph AI",
     subtitle: "Graph RAG Knowledge Engine (IIIT Delhi Hackathon)",

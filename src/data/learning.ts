@@ -7,7 +7,7 @@ import {
 } from "@/types/portfolio";
 
 export const LEARNING_SECTION_HEADER = {
-  eyebrow: "CONTINUOUS LEARNING // 05",
+  eyebrow: "CONTINUOUS LEARNING // 06",
   title: "What I’m Learning Now",
   intro:
     "I’m strengthening my foundations in System Design, Backend Engineering, Data Structures & Algorithms, and AI Engineering. I’m also exploring Retrieval-Augmented Generation and LangChain to understand how intelligent applications can retrieve trusted context, use tools, and generate more grounded responses.",
